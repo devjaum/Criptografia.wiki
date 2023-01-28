@@ -1,1 +1,3 @@
-Welcome to the Criptografia wiki!
+# HOME
+
+- Este código é uma classe JavaScript chamada CRIPTO que criptografa e descriptografa uma string. Ele usa uma matriz para armazenar cada caractere da string e, em seguida, utiliza um algoritmo de embaralhamento para criptografar cada caractere e gerar uma chave. Ele tem capacidade de criptografar até 16 caracteres. Ele também tem métodos para descriptografar a string usando a chave gerada e para copiar a chave para a área de transferência do navegador. Ele também tem eventos de clique para os botões de criptografar e descriptografar e elementos HTML para exibir a string criptografada e a chave gerada.
